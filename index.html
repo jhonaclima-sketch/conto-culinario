@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>Conto Culinário — Onde cada mordida conta uma história</title>
+<meta name="description" content="Restaurante Conto Culinário em Ponta Grossa: cozinha autoral, cardápio interativo, pedido pelo WhatsApp e reserva de mesa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="intro" role="presentation">
+  <div>
+    <p class="q">E se o seu restaurante fosse <em>assim</em> na internet?</p>
+    <small>Conto Culinário apresenta</small>
+  </div>
+</div>
+<div class="bar top"></div><div class="bar bottom"></div>
+<div id="progress"></div>
+
+<header id="header">
+  <a class="logo" href="#inicio">Conto <b>Culinário</b></a>
+  <nav>
+    <a href="#historia">A história</a>
+    <a href="#cardapio">Cardápio</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#reserva">Reserva</a>
+  </nav>
+  <a class="btn small" href="#reserva">Reservar mesa</a>
+</header>
+
+<main id="inicio">
+  <!-- abertura -->
+  <section class="hero">
+    <img class="bg parallax" src="legumes.jpg" alt="Legumes frescos mergulhando na água sobre fundo preto">
+    <div class="hero-in">
+      <p class="kicker reveal">Restaurante · Ponta Grossa — PR</p>
+      <h1 class="reveal d1">Onde cada mordida conta uma <em>história</em></h1>
+      <p class="reveal d2">Ingredientes frescos, fogo de verdade e pratos que chegam à mesa como cena de filme. Role a página e assista ao nosso conto — depois, prove.</p>
+      <div class="cta reveal d2">
+        <a class="btn" href="#cardapio">Ver o cardápio</a>
+        <a class="btn ghost" href="#reserva">Reservar uma mesa</a>
+      </div>
+    </div>
+    <div class="scroll-hint">Role para assistir</div>
+  </section>
+
+  <!-- capítulos -->
+  <section class="chapter" id="historia">
+    <img class="bg parallax" src="faca.jpg" alt="Mãos do chef fatiando cebola com faca afiada em cozinha escura">
+    <div class="chapter-in">
+      <p class="cap reveal">Capítulo um</p>
+      <h2 class="reveal d1">Preparado com precisão</h2>
+      <p class="reveal d2">Cada corte tem intenção. Antes do fogo, antes do molho, existe a lâmina — e o respeito por cada ingrediente que entra na nossa cozinha.</p>
+    </div>
+  </section>
+
+  <section class="chapter right">
+    <img class="bg parallax" src="massa.jpg" alt="Massa fumegante enrolada no garfo sobre fundo preto" style="object-position:center 30%">
+    <div class="chapter-in">
+      <p class="cap reveal">Capítulo dois</p>
+      <h2 class="reveal d1">Feito à perfeição</h2>
+      <p class="reveal d2">Massa no ponto exato, vapor subindo, molho abraçando cada fio. O instante em que o prato sai da panela é o nosso close favorito.</p>
+    </div>
+  </section>
+
+  <section class="chapter">
+    <img class="bg parallax" src="wok.jpg" alt="Chef salteando ingredientes na wok com chamas altas" style="object-position:center 25%">
+    <div class="chapter-in">
+      <p class="cap reveal">Capítulo três</p>
+      <h2 class="reveal d1">Feito quente, servido mais fresco</h2>
+      <p class="reveal d2">A wok pega fogo, o aroma invade o salão e, em segundos, o prato está na sua mesa. Sem espera, sem atalho: só técnica e calor.</p>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marquee"></div>
+  </div>
+
+  <!-- destaques -->
+  <section class="block">
+    <div class="sec-head reveal">
+      <p class="kicker">Os bastidores</p>
+      <h2>Sabor em <em>cada detalhe</em></h2>
+      <p>Do empratamento com pinça à mesa cheia de amigos: aqui, comer bem é uma experiência inteira — não só o prato.</p>
+    </div>
+    <div class="editorial">
+      <figure class="tall reveal">
+        <img src="assinatura.jpg" alt="Prato autoral servido em tigela de pedra escura">
+        <figcaption>Assinatura da casa<small>Pratos autorais que mudam com a estação</small></figcaption>
+      </figure>
+      <figure class="wide reveal d1">
+        <img src="toque-final.jpg" alt="Chef finalizando prato com pinça, detalhe a detalhe">
+        <figcaption>Toque final<small>Finalização à vista, na bancada do chef</small></figcaption>
+      </figure>
+      <figure class="wide reveal d2">
+        <img src="mesa.jpg" alt="Mesa vista de cima, cheia de pratos para compartilhar">
+        <figcaption>Mais que uma refeição<small>Mesas para compartilhar, brindar e demorar</small></figcaption>
+      </figure>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><b>4,9</b><span>avaliação média dos clientes</span></div>
+      <div class="stat reveal d1"><b>40+</b><span>pratos no cardápio da casa</span></div>
+      <div class="stat reveal d2"><b>12</b><span>anos contando histórias à mesa</span></div>
+      <div class="stat reveal d2"><b>7 dias</b><span>aberto, do almoço ao jantar</span></div>
+    </div>
+  </section>
+
+  <!-- cardápio -->
+  <div class="menu-wrap" id="cardapio">
+    <section class="block">
+      <div class="sec-head reveal">
+        <p class="kicker">Cardápio</p>
+        <h2>Escolha o seu <em>próximo capítulo</em></h2>
+        <p>Toque numa categoria, monte seu pedido e envie pelo WhatsApp. Preços de exemplo — troque pelos seus.</p>
+      </div>
+      <div class="cats reveal" id="cats" role="tablist" aria-label="Categorias do cardápio"></div>
+      <div class="menu-grid">
+        <figure class="menu-photo reveal">
+          <img id="menuImg" src="chines.jpg" alt="Prato em destaque da categoria">
+          <figcaption><b id="menuCatTitle">Chinês</b><span id="menuCatDesc"></span></figcaption>
+        </figure>
+        <div id="dishList"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- galeria -->
+  <section class="block" id="galeria">
+    <div class="sec-head reveal">
+      <p class="kicker">Galeria</p>
+      <h2>Cenas da <em>nossa cozinha</em></h2>
+      <p>Um pouco do que espera por você — do forno a lenha à sobremesa que fecha a noite.</p>
+    </div>
+    <div class="gallery">
+      <figure class="reveal"><img src="forno.jpg" alt="Pizza assando em forno a lenha com chamas"><figcaption>Direto do forno a lenha</figcaption></figure>
+      <figure class="reveal d1"><img src="burger.jpg" alt="Hambúrguer artesanal alto, com queijo e salada"><figcaption>O burger da casa</figcaption></figure>
+      <figure class="reveal d2"><img src="samosa.jpg" alt="Samosas douradas com molhos de acompanhamento"><figcaption>Samosa crocante</figcaption></figure>
+      <figure class="reveal"><img src="paneer.jpg" alt="Chilli paneer apimentado em tigela"><figcaption>Chilli paneer</figcaption></figure>
+      <figure class="reveal d1"><img src="cafe-gelado.jpg" alt="Café gelado cremoso em copo alto"><figcaption>Café gelado cremoso</figcaption></figure>
+      <figure class="reveal d2"><img src="sobremesa.jpg" alt="Sobremesa de chocolate empratada com elegância"><figcaption>O final feliz</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- reserva -->
+  <section class="block" id="reserva">
+    <div class="reserve">
+      <figure class="reserve-photo reveal">
+        <img src="salao.jpg" alt="Salão elegante do restaurante à noite, com mesas postas">
+      </figure>
+      <div>
+        <div class="sec-head reveal" style="margin-bottom:30px">
+          <p class="kicker">Reserva de mesa</p>
+          <h2>Sua mesa <em>espera</em></h2>
+          <p>Preencha e confirme pelo WhatsApp em segundos. Respondemos em horário de funcionamento.</p>
+        </div>
+        <form id="reserveForm" class="reveal d1" novalidate>
+          <div class="field">
+            <label for="rName">Seu nome</label>
+            <input id="rName" type="text" placeholder="Ex.: Maria Silva" autocomplete="name">
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="rDate">Data</label>
+              <input id="rDate" type="date">
+            </div>
+            <div class="field">
+              <label for="rTime">Horário</label>
+              <select id="rTime">
+                <option>12:00</option><option>12:30</option><option>13:00</option>
+                <option selected>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="rPeople">Pessoas</label>
+              <select id="rPeople">
+                <option>2 pessoas</option><option>3 pessoas</option><option selected>4 pessoas</option>
+                <option>5 pessoas</option><option>6 pessoas</option><option>7 ou mais</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="rOccasion">Ocasião</label>
+              <select id="rOccasion">
+                <option>Jantar</option><option>Aniversário</option><option>Encontro a dois</option>
+                <option>Família</option><option>Trabalho</option>
+              </select>
+            </div>
+          </div>
+          <p class="form-error" id="reserveError" role="alert"></p>
+          <button class="btn" type="submit" style="justify-content:center">Confirmar reserva no WhatsApp</button>
+          <p class="form-note">Ter–Dom, 11h30 às 23h · Rua das Flores, 123 — Centro, Ponta Grossa/PR (endereço de exemplo)</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- final -->
+  <section class="finale">
+    <img class="bg parallax" src="salao.jpg" alt="" aria-hidden="true">
+    <div class="finale-in">
+      <p class="kicker reveal">Boa comida. Grandes momentos.</p>
+      <h2 class="reveal d1">Aguardamos<br>sua <em>visita</em></h2>
+      <p class="reveal d2">Reserve, peça pelo WhatsApp ou simplesmente apareça. A próxima cena dessa história acontece na sua mesa.</p>
+      <div class="cta reveal d2" style="justify-content:center">
+        <a class="btn" href="#reserva">Reservar agora</a>
+        <a class="btn ghost" href="#cardapio">Montar um pedido</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot">
+    <div>
+      <p class="brand">Conto Culinário</p>
+      <p>Onde cada mordida conta uma história. Cozinha autoral, forno a lenha e wok em chamas no coração de Ponta Grossa.</p>
+    </div>
+    <div>
+      <h4>Navegue</h4>
+      <a href="#historia">A história</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#reserva">Reserva de mesa</a>
+    </div>
+    <div>
+      <h4>Visite</h4>
+      <p>Rua das Flores, 123 — Centro<br>Ponta Grossa/PR<br><br>Ter–Dom · 11h30 às 23h<br>WhatsApp (42) 99999-9999</p>
+    </div>
+  </div>
+  <div class="copy">
+    <span>© 2026 Conto Culinário. Todos os direitos reservados.</span>
+    <span>Endereço, preços e WhatsApp de exemplo.</span>
+  </div>
+</footer>
+
+<button id="cartBar" type="button">
+  <span id="cartBarText">Ver pedido</span><span id="cartBarTotal">R$ 0,00</span>
+</button>
+
+<div id="overlay"></div>
+<aside id="drawer" aria-label="Seu pedido">
+  <div class="drawer-head">
+    <h3>Seu pedido</h3>
+    <button class="icon-btn" id="closeDrawer" type="button" aria-label="Fechar pedido">✕</button>
+  </div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot" id="cartFoot">
+    <div class="total-line"><span>Subtotal</span><span id="subtotal">R$ 0,00</span></div>
+    <div class="total-line"><span>Taxa de entrega</span><span>R$ 7,90</span></div>
+    <div class="total-line grand"><span>Total</span><span id="grandTotal">R$ 0,00</span></div>
+    <a class="btn" id="checkout" href="#" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
+  </div>
+</aside>
+<div id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
